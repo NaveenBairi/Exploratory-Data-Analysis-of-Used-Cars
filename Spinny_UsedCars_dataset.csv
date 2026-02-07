@@ -1,0 +1,877 @@
+,Model,Brand,Car,Registration,Transmission,Fuel_Type,KM,Price
+0,2019,Renault,Kwid,TS08,manual,petrol,43.5K km,3.42 Lakh
+1,2015,Maruti,Wagon R,TS09,manual,petrol,76K km,3.05 Lakh
+2,2017,Maruti,Dzire,TS10,manual,petrol,32.5K km,5.31 Lakh
+3,2015,Maruti,Celerio,TS09,manual,petrol,53K km,2.86 Lakh
+4,2018,Maruti,Alto 800,AP31,manual,petrol,26.5K km,2.86 Lakh
+5,2023,Kia,Seltos,TS08,automatic,petrol,79.5K km,12.18 Lakh
+6,2018,Hyundai,Xcent,TS07,manual,petrol,57.5K km,4.74 Lakh
+7,2022,Maruti,Wagon R,TS07,automatic,petrol,24.5K km,6.01 Lakh
+8,2012,Maruti,Swift,AP28,manual,petrol,14K km,3.64 Lakh
+9,2019,Hyundai,Santro,TS08,automatic,petrol,32.5K km,4.58 Lakh
+10,2016,Honda,Jazz,TS07,manual,petrol,53K km,4.72 Lakh
+11,2022,Renault,Kiger,AP39,manual,petrol,51.5K km,6.17 Lakh
+12,2022,Kia,Seltos,TS11,manual,diesel,83K km,10.64 Lakh
+13,2023,Honda,City,TS03,manual,petrol,75K km,10.77 Lakh
+14,2019,Hyundai,Santro,TS05,automatic,petrol,40.5K km,4.50 Lakh
+15,2022,Mahindra,Thar,TS07,manual,diesel,39.5K km,12.70 Lakh
+16,2014,Hyundai,Grand i10,AP09,manual,petrol,62.5K km,3.71 Lakh
+17,2024,Jeep,Compass,TS33,automatic,diesel,58K km,21.90 Lakh
+18,2019,Mahindra,XUV 300,TS07,manual,petrol,54K km,7.38 Lakh
+19,2017,Maruti,Dzire,TS08,automatic,petrol,112K km,5.37 Lakh
+20,2017,Renault,Kwid,TS10,manual,petrol,49.5K km,2.64 Lakh
+21,2012,Hyundai,i10,AP28,manual,petrol,58.5K km,2.71 Lakh
+22,2017,Maruti,Alto 800,TS08,manual,petrol,70.5K km,2.44 Lakh
+23,2014,Maruti,Swift Dzire,TS09,manual,petrol,56K km,4.11 Lakh
+24,2021,Hyundai,Verna,TS09,manual,petrol,50.5K km,8.95 Lakh
+25,2021,Kia,Seltos,TS08,automatic,petrol,66.5K km,13.06 Lakh
+26,2019,Hyundai,Creta,TS09,manual,petrol,75.5K km,9.42 Lakh
+27,2016,Maruti,Vitara Brezza,TS09,manual,diesel,78.5K km,6.63 Lakh
+28,2015,Maruti,Alto K10,TS02,manual,petrol,48K km,2.80 Lakh
+29,2021,Kia,Seltos,TS11,manual,petrol,34.5K km,10.35 Lakh
+30,2018,Maruti,Wagon R,TS08,manual,petrol,47.5K km,3.96 Lakh
+31,2023,Kia,Carens,TS07,automatic,petrol,40K km,16.32 Lakh
+32,2018,Maruti,Ciaz,TS08,manual,Petrol,61.5K km,6.34 Lakh
+33,2020,Maruti,Alto 800,TS08,manual,petrol,31K km,3.18 Lakh
+34,2020,Maruti,Swift,TS28,automatic,petrol,97K km,4.91 Lakh
+35,2018,Jeep,Compass,AP31,manual,diesel,77.5K km,10.90 Lakh
+36,2019,Kia,Seltos,TS07,automatic,petrol,106K km,10.53 Lakh
+37,2013,Honda,Brio,AP28,manual,petrol,61.5K km,2.62 Lakh
+38,2015,Maruti,Wagon R,TS10,manual,petrol,24K km,3.08 Lakh
+39,2016,Hyundai,Eon,TS15,manual,petrol,59.5K km,2.60 Lakh
+40,2020,Kia,Seltos,TS07,automatic,petrol,88.5K km,11.67 Lakh
+41,2022,Toyota,Urban Cruiser,TS03,automatic,petrol,91K km,7.51 Lakh
+42,2016,Honda,Jazz,AP05,manual,petrol,106K km,4.69 Lakh
+43,2014,Hyundai,Xcent,TS07,manual,petrol,35K km,3.96 Lakh
+44,2021,Honda,Jazz,TS08,automatic,petrol,47.5K km,6.91 Lakh
+45,2013,Honda,Brio,AP09,manual,petrol,75K km,2.64 Lakh
+46,2011,Hyundai,i10,TS07,manual,petrol,66.5K km,2.38 Lakh
+47,2015,Maruti,Alto K10,TS13,automatic,petrol,89.5K km,2.40 Lakh
+48,2020,Kia,Seltos,TS07,automatic,petrol,96K km,10.85 Lakh
+49,2019,Renault,Kwid,TS07,automatic,petrol,53K km,3.76 Lakh
+50,2021,Maruti,Alto 800,TS07,manual,petrol,7.5K km,3.48 Lakh
+51,2021,Skoda,Superb,AP39,automatic,petrol,86K km,20.78 Lakh
+52,2021,Volkswagen,Vento,TS09,automatic,petrol,84K km,8.32 Lakh
+53,2019,Maruti,S-Cross,TS07,manual,diesel,88.5K km,7.37 Lakh
+54,2018,Maruti,Baleno,TS07,manual,petrol,59.5K km,5.65 Lakh
+55,2022,Volkswagen,Virtus,TS08,automatic,petrol,92.5K km,12.63 Lakh
+56,2022,Kia,Seltos,TS05,manual,petrol,38K km,12.42 Lakh
+57,2016,Maruti,Celerio,TS08,automatic,petrol,32K km,4.01 Lakh
+58,2021,Maruti,Swift,TS08,automatic,petrol,51K km,5.75 Lakh
+59,2020,Maruti,Alto 800,TS08,manual,petrol,57.5K km,3.27 Lakh
+60,2021,Tata,Altroz,TS08,manual,petrol,39K km,5.95 Lakh
+61,2015,Nissan,Micra Active,TS07,manual,petrol,61K km,3.17 Lakh
+62,2019,Maruti,Alto 800,TS08,manual,petrol,25K km,2.87 Lakh
+63,2020,Maruti,Wagon R 1.0,AP39,automatic,petrol,39K km,4.32 Lakh
+64,2022,Renault,Kiger,TS07,manual,petrol,45K km,7.42 Lakh
+65,2016,Maruti,Wagon R,TS07,manual,petrol,51K km,3.29 Lakh
+66,2022,Maruti,S-Presso,AP39,manual,petrol,26.5K km,3.88 Lakh
+67,2018,Maruti,Swift,TS09,automatic,diesel,77K km,6.45 Lakh
+68,2024,Maruti,Swift,TS15,manual,petrol,56K km,7.22 Lakh
+69,2012,Hyundai,i10,AP28,manual,petrol,42K km,2.46 Lakh
+70,2016,Honda,Brio,AP31,manual,petrol,90.5K km,3.31 Lakh
+71,2022,Hyundai,Alcazar,TS07,automatic,diesel,46.5K km,17.22 Lakh
+72,2022,Maruti,Alto 800,TS07,manual,petrol,15.5K km,3.67 Lakh
+73,2013,Maruti,Swift,AP28,manual,diesel,84K km,3.38 Lakh
+74,2020,Kia,Seltos,AP39,manual,petrol,101K km,8.92 Lakh
+75,2014,Hyundai,Grand i10,TS09,manual,petrol,79.5K km,3.84 Lakh
+76,2023,Renault,Kiger,TS08,manual,petrol,37.5K km,6.44 Lakh
+77,2021,Maruti,Alto 800,TS16,manual,petrol,42.5K km,3.33 Lakh
+78,2022,Nissan,Magnite,TS09,manual,petrol,49.5K km,7.19 Lakh
+79,2020,Kia,Seltos,AP39,automatic,diesel,86.5K km,12.81 Lakh
+80,2019,Hyundai,Santro,TS15,manual,petrol,32K km,4.20 Lakh
+81,2017,Honda,Brio,TS07,manual,petrol,93.5K km,3.49 Lakh
+82,2017,Honda,Brio,TS08,manual,petrol,37K km,3.57 Lakh
+83,2014,Maruti,Swift,AP31,manual,petrol,96K km,4.06 Lakh
+84,2016,Maruti,Alto 800,AP31,manual,petrol,110.5K km,2.05 Lakh
+85,2014,Honda,Amaze,AP28,manual,petrol,70.5K km,3.30 Lakh
+86,2020,Renault,Triber,TS09,manual,petrol,37K km,5.56 Lakh
+87,2021,Renault,Kwid,TS15,manual,petrol,22.5K km,3.87 Lakh
+88,2019,Kia,Seltos,TS10,manual,petrol,64K km,11.65 Lakh
+89,2022,Hyundai,Aura,TS07,manual,petrol,26.5K km,6.66 Lakh
+90,2021,Kia,Seltos,TS07,manual,petrol,33K km,11.62 Lakh
+91,2019,Maruti,Alto 800,TS15,manual,petrol,11K km,3.15 Lakh
+92,2012,Ford,Figo,AP10,manual,diesel,111K km,2.40 Lakh
+93,2016,Maruti,Celerio,TS03,automatic,petrol,119K km,2.81 Lakh
+94,2021,Maruti,XL6,TS10,automatic,petrol,113K km,9.42 Lakh
+95,2016,Hyundai,Elite i20,AP31,manual,petrol,83.5K km,4.92 Lakh
+96,2022,Kia,Carens,TS08,manual,diesel,44K km,14.42 Lakh
+97,2020,Hyundai,Aura,TS07,automatic,petrol,47.5K km,5.85 Lakh
+98,2018,Maruti,Wagon R 1.0,TS08,automatic,petrol,68.5K km,4.13 Lakh
+99,2023,Kia,Seltos,AP40,automatic,diesel,118.5K km,15.42 Lakh
+100,2022,Renault,Kiger,TS10,automatic,petrol,28.5K km,8.08 Lakh
+101,2016,Honda,Jazz,TS07,manual,petrol,74.5K km,4.71 Lakh
+102,2014,Hyundai,i10,AP03,manual,petrol,106.5K km,2.94 Lakh
+103,2017,Datsun,Redi-GO,TS08,manual,petrol,12.5K km,2.42 Lakh
+104,2016,Hyundai,i10,AP07,manual,petrol,108.5K km,3.13 Lakh
+105,2020,Kia,Seltos,TS12,automatic,diesel,112K km,13.14 Lakh
+106,2016,Honda,Jazz,TS07,manual,petrol,47K km,5.15 Lakh
+107,2020,Maruti,Alto 800,TS34,manual,petrol,86.5K km,2.92 Lakh
+108,2023,Honda,Elevate,AP40,manual,petrol,83.5K km,11.13 Lakh
+109,2017,Maruti,Alto 800,TS08,manual,petrol,48.5K km,2.82 Lakh
+110,2015,Ford,EcoSport,TS09,manual,petrol,78K km,4.48 Lakh
+111,2015,Maruti,Celerio,TS07,automatic,petrol,111.5K km,3.16 Lakh
+112,2023,Maruti,Alto 800,TS09,manual,petrol,48.5K km,3.46 Lakh
+113,2018,Maruti,Baleno,TS13,manual,petrol,47.5K km,5.45 Lakh
+114,2024,Kia,Sonet,TG05,manual,diesel,24K km,10.98 Lakh
+115,2021,Maruti,Baleno,TS10,manual,petrol,37K km,6.62 Lakh
+116,2024,Renault,Triber,TG08,automatic,petrol,27.5K km,7.52 Lakh
+117,2018,Maruti,Alto 800,TS08,manual,petrol,64K km,2.84 Lakh
+118,2023,Kia,Sonet,TS08,manual,diesel,66K km,8.69 Lakh
+119,2019,Maruti,Alto 800,TS07,manual,petrol,31.5K km,3.01 Lakh
+120,2023,Maruti,S-Presso,TS08,manual,petrol,13.5K km,4.58 Lakh
+121,2017,Renault,Kwid,TS09,manual,petrol,69.5K km,2.51 Lakh
+122,2018,Renault,Captur,AP37,manual,diesel,95K km,6.20 Lakh
+123,2021,Hyundai,Creta,TS09,automatic,diesel,52.5K km,14.92 Lakh
+124,2023,Maruti,Ignis,TS02,manual,petrol,39.5K km,5.22 Lakh
+125,2021,Maruti,Vitara Brezza,TS08,automatic,petrol,102K km,8.56 Lakh
+126,2021,Kia,Seltos,TS10,automatic,petrol,54.5K km,13.16 Lakh
+127,2015,Renault,Duster,TS07,manual,diesel,129.5K km,5.02 Lakh
+128,2017,Honda,Brio,TS07,manual,petrol,79K km,3.81 Lakh
+129,2017,Hyundai,Elite i20,AP16,manual,petrol,73.5K km,5.05 Lakh
+130,2021,Kia,Seltos,TS07,automatic,petrol,114K km,10.07 Lakh
+131,2017,Hyundai,Eon,TS10,manual,petrol,10.5K km,3.20 Lakh
+132,2019,Kia,Seltos,TS08,automatic,petrol,72.5K km,11.03 Lakh
+133,2014,Maruti,Swift,AP29,manual,petrol,143.5K km,3.28 Lakh
+134,2013,Maruti,Alto 800,AP31,manual,petrol,46.5K km,2.09 Lakh
+135,2018,Maruti,Alto 800,TS07,manual,petrol,72.5K km,2.77 Lakh
+136,2016,Mahindra,KUV100,TS10,manual,petrol,77.5K km,3.28 Lakh
+137,2022,Kia,Seltos,TS08,automatic,petrol,47.5K km,15.26 Lakh
+138,2019,Hyundai,Elite i20,TS07,automatic,petrol,33.5K km,7.13 Lakh
+139,2023,Toyota,Glanza,TS13,automatic,petrol,14K km,8.49 Lakh
+140,2014,Hyundai,Xcent,TS09,manual,petrol,100.5K km,3.36 Lakh
+141,2022,Kia,Sonet,TS07,automatic,diesel,86.5K km,10.41 Lakh
+142,2021,Renault,Kiger,TS07,automatic,petrol,42K km,7.28 Lakh
+143,2022,Kia,Sonet,AP39,manual,petrol,46.5K km,9.20 Lakh
+144,2011,Hyundai,i10,AP09,manual,petrol,70K km,2.21 Lakh
+145,2018,Maruti,Baleno,TS07,automatic,petrol,48K km,6.50 Lakh
+146,2021,Maruti,Alto 800,TS38,manual,petrol,29K km,3.40 Lakh
+147,2018,Hyundai,Elite i20,AP02,manual,petrol,93.5K km,5.15 Lakh
+148,2018,Maruti,Ignis,TS02,manual,petrol,82K km,4.40 Lakh
+149,2017,Ford,EcoSport,TS09,manual,diesel,105K km,6.74 Lakh
+150,2022,Skoda,Kushaq,TS09,manual,petrol,51K km,11.60 Lakh
+151,2022,Maruti,Swift,TS07,automatic,petrol,34K km,6.62 Lakh
+152,2022,Maruti,Ciaz,TS09,manual,petrol,39.5K km,8.73 Lakh
+153,2018,Honda,WR-V,TS12,manual,diesel,118K km,6 Lakh
+154,2021,Maruti,Alto 800,TS08,manual,petrol,15.5K km,3.50 Lakh
+155,2019,Maruti,Alto 800,TS36,manual,petrol,46K km,3.20 Lakh
+156,2021,Hyundai,Venue,TS07,manual,petrol,40.5K km,8.94 Lakh
+157,2017,Maruti,Alto 800,TS07,manual,petrol,42.5K km,2.67 Lakh
+158,2020,Kia,Seltos,TS13,automatic,diesel,79.5K km,12.88 Lakh
+159,2016,Hyundai,Creta,TS10,automatic,petrol,146K km,7.19 Lakh
+160,2012,Maruti,Ritz,AP09,manual,petrol,87.5K km,2.19 Lakh
+161,2019,Renault,Kwid,TS08,automatic,petrol,27K km,3.94 Lakh
+162,2020,Kia,Seltos,TS11,manual,petrol,48.5K km,10.06 Lakh
+163,2021,Kia,Seltos,TS09,automatic,petrol,84K km,12.28 Lakh
+164,2018,Maruti,Ignis,TS07,manual,petrol,22.5K km,4.32 Lakh
+165,2013,Honda,Amaze,AP28,manual,petrol,114K km,3.52 Lakh
+166,2018,Maruti,Ciaz,AP27,automatic,petrol,105K km,6.16 Lakh
+167,2016,Maruti,Celerio,TS10,automatic,petrol,57.5K km,3.61 Lakh
+168,2022,Kia,Seltos,TS08,manual,petrol,58.5K km,11.59 Lakh
+169,2013,Maruti,Swift,AP09,manual,petrol,104.5K km,3.36 Lakh
+170,2017,Maruti,Celerio,TS09,automatic,petrol,62.5K km,3.92 Lakh
+171,2022,Kia,Seltos,TS30,manual,diesel,48.5K km,13.93 Lakh
+172,2019,Ford,Figo Aspire,TS08,manual,petrol,38K km,5.40 Lakh
+173,2022,Honda,City,TS15,manual,petrol,68.5K km,10.18 Lakh
+174,2022,Maruti,Brezza,TS02,manual,petrol,122.5K km,9.19 Lakh
+175,2022,Volkswagen,Taigun,TS08,automatic,petrol,54.5K km,12.27 Lakh
+176,2016,Honda,Jazz,TS09,manual,petrol,99.5K km,3.96 Lakh
+177,2020,Hyundai,Venue,TS09,automatic,petrol,69K km,8.29 Lakh
+178,2019,Kia,Seltos,TS10,manual,petrol,52K km,10.70 Lakh
+179,2022,Kia,Sonet,TS15,manual,diesel,79K km,9.25 Lakh
+180,2012,Nissan,Micra,AP26,manual,petrol,64K km,2.29 Lakh
+181,2015,Hyundai,Elite i20,TS08,manual,diesel,121.5K km,4.54 Lakh
+182,2021,Maruti,Alto 800,TS07,manual,petrol,20.5K km,3.41 Lakh
+183,2021,Maruti,Alto 800,TS08,manual,petrol,22K km,3.39 Lakh
+184,2023,Toyota,Urban Cruiser Hyryder,AP39,automatic,hybrid,36.5K km,17.24 Lakh
+185,2015,Maruti,Swift,TS09,manual,petrol,103K km,4.11 Lakh
+186,2016,Maruti,Wagon R,TS08,manual,petrol,51.5K km,3.08 Lakh
+187,2023,Kia,Sonet,AP39,manual,petrol,23K km,9.25 Lakh
+188,2018,Hyundai,Eon,TS08,manual,petrol,45.5K km,3.18 Lakh
+189,2019,Hyundai,Santro,TS09,automatic,petrol,108K km,3.69 Lakh
+190,2022,Maruti,Celerio,TS07,manual,petrol,45K km,4.52 Lakh
+191,2024,Tata,Curvv,TG08,manual,petrol,7K km,14.81 Lakh
+192,2017,Maruti,Ignis,TS07,manual,petrol,55K km,4.31 Lakh
+193,2015,Maruti,Baleno,AP31,manual,petrol,93K km,4.50 Lakh
+194,2013,Maruti,Alto 800,AP29,manual,cng,108.5K km,2.13 Lakh
+195,2022,Kia,Sonet,AP39,automatic,diesel,93.5K km,9.23 Lakh
+196,2018,Renault,Kwid,TS11,automatic,petrol,61.5K km,3.21 Lakh
+197,2021,Kia,Seltos,TS03,automatic,petrol,73K km,12.23 Lakh
+198,2022,Kia,Seltos,TS36,automatic,diesel,58K km,15.45 Lakh
+199,2022,Maruti,Alto 800,TS07,manual,petrol,41K km,3.55 Lakh
+200,2023,Hyundai,Aura,TS12,manual,petrol,26K km,6.23 Lakh
+201,2021,Mahindra,XUV 300,TS15,manual,petrol,81K km,7.66 Lakh
+202,2012,Hyundai,i10,AP29,manual,petrol,101K km,2.34 Lakh
+203,2018,Maruti,Alto 800,TS07,manual,petrol,70K km,2.39 Lakh
+204,2023,Honda,Elevate,AP40,manual,petrol,40K km,11.95 Lakh
+205,2022,Honda,City,TS07,automatic,petrol,84.5K km,11.33 Lakh
+206,2021,Mahindra,Thar,TS08,manual,diesel,59.5K km,11.32 Lakh
+207,2017,Maruti,Ignis,TS07,manual,petrol,65K km,4.77 Lakh
+208,2022,Skoda,Kushaq,TS07,automatic,petrol,102.5K km,11.93 Lakh
+209,2019,Honda,City,TS07,manual,petrol,46.5K km,8.43 Lakh
+210,2018,Maruti,Alto 800,AP30,manual,petrol,79K km,2.28 Lakh
+211,2013,Ford,Figo,AP09,manual,petrol,105K km,2.22 Lakh
+212,2017,Nissan,Micra Active,TS07,manual,petrol,79.5K km,3.34 Lakh
+213,2021,Maruti,Vitara Brezza,TS08,automatic,petrol,95K km,8.40 Lakh
+214,2018,Datsun,Redi-GO,TS07,manual,petrol,50.5K km,2.35 Lakh
+215,2021,Kia,Sonet,TS32,manual,diesel,40.5K km,9.13 Lakh
+216,2023,Renault,Kwid,TS09,automatic,petrol,29.5K km,5.08 Lakh
+217,2017,Datsun,GO,TS08,manual,petrol,33K km,2.66 Lakh
+218,2022,Renault,Kwid,TS08,automatic,petrol,31.5K km,4.92 Lakh
+219,2020,Hyundai,Elite i20,TS09,manual,petrol,122.5K km,5.99 Lakh
+220,2022,Volkswagen,Taigun,TS10,manual,petrol,24.5K km,12.32 Lakh
+221,2022,Maruti,Brezza,TS07,manual,petrol,28.5K km,10.02 Lakh
+222,2020,Maruti,Alto 800,AP39,manual,petrol,40.5K km,2.97 Lakh
+223,2012,Maruti,Swift,AP31,manual,petrol,77.5K km,2.97 Lakh
+224,2016,Ford,EcoSport,AP40,manual,diesel,106.5K km,5.28 Lakh
+225,2013,Honda,Brio,AP11,manual,petrol,73.5K km,2.36 Lakh
+226,2023,Maruti,S-Presso,TS10,manual,petrol,40.5K km,3.97 Lakh
+227,2022,Volkswagen,Taigun,TS08,automatic,petrol,60K km,12.24 Lakh
+228,2022,Maruti,Alto 800,TS03,manual,petrol,18K km,3.67 Lakh
+229,2018,Hyundai,Elite i20,TS07,manual,petrol,63K km,5.39 Lakh
+230,2021,Maruti,Dzire,TS15,manual,petrol,39.5K km,6.68 Lakh
+231,2012,Maruti,Wagon R 1.0,AP29,manual,cng,85K km,2.49 Lakh
+232,2015,Hyundai,Grand i10,TS16,manual,petrol,146.5K km,3.55 Lakh
+233,2020,Ford,Figo Aspire,TS09,manual,petrol,49K km,5.85 Lakh
+234,2016,Renault,Kwid,AP05,manual,petrol,55K km,2.47 Lakh
+235,2021,Maruti,Alto 800,TS29,manual,petrol,65K km,2.80 Lakh
+236,2022,Hyundai,Venue,TS13,manual,petrol,31.5K km,8.17 Lakh
+237,2020,Renault,Kwid,TS08,automatic,petrol,117K km,3.51 Lakh
+238,2023,Maruti,Celerio,AP40,manual,petrol,22K km,5.75 Lakh
+239,2022,Kia,Seltos,TS07,automatic,diesel,48K km,15.81 Lakh
+240,2023,Honda,Amaze,TS07,manual,petrol,10K km,7.83 Lakh
+241,2023,Honda,City,TS07,manual,petrol,26.5K km,13.24 Lakh
+242,2019,Hyundai,Eon,TS13,manual,petrol,30.5K km,3.05 Lakh
+243,2014,Maruti,Celerio,TS10,automatic,petrol,41.5K km,3.47 Lakh
+244,2022,Kia,Seltos,TS07,automatic,petrol,45K km,13.11 Lakh
+245,2016,Hyundai,i10,AP31,manual,petrol,100.5K km,3 Lakh
+246,2017,Maruti,Alto 800,TS08,manual,petrol,78K km,2.48 Lakh
+247,2020,MG,Hector,AP39,manual,hybrid,63.5K km,10.39 Lakh
+248,2021,Volkswagen,Vento,TS08,automatic,petrol,119.5K km,8.22 Lakh
+249,2017,Honda,Jazz,TS09,automatic,petrol,25K km,5.64 Lakh
+250,2018,Maruti,Alto 800,AP16,manual,cng,113.5K km,2.52 Lakh
+251,2018,Maruti,Baleno,TS08,manual,petrol,45.5K km,5.79 Lakh
+252,2013,Maruti,Alto K10,AP28,manual,petrol,43K km,2.27 Lakh
+253,2017,Renault,Kwid,TS15,automatic,petrol,36.5K km,3.50 Lakh
+254,2020,Hyundai,Creta,TS13,automatic,petrol,106.5K km,12.13 Lakh
+255,2023,Kia,Seltos,TS07,automatic,petrol,24K km,12.99 Lakh
+256,2022,Tata,Altroz,TS36,manual,diesel,51K km,8.07 Lakh
+257,2022,Volkswagen,Virtus,TS10,manual,petrol,44K km,11.34 Lakh
+258,2011,Hyundai,i10,AP10,manual,petrol,35K km,2.49 Lakh
+259,2022,Hyundai,Venue,TS07,manual,diesel,42.5K km,9.04 Lakh
+260,2017,Maruti,Alto 800,TS09,manual,petrol,22.5K km,2.82 Lakh
+261,2021,Honda,WR-V,AP39,manual,diesel,116K km,6.83 Lakh
+262,2015,Maruti,Celerio,TS10,automatic,petrol,66.5K km,3.60 Lakh
+263,2015,Hyundai,Elite i20,TS09,manual,petrol,98.5K km,4.36 Lakh
+264,2023,MG,Astor,AP39,automatic,petrol,29K km,10.88 Lakh
+265,2016,Maruti,Alto K10,TS07,manual,petrol,62.5K km,2.46 Lakh
+266,2022,Renault,Kiger,TS15,automatic,petrol,18K km,7.11 Lakh
+267,2017,Maruti,Wagon R 1.0,AP07,automatic,petrol,77.5K km,3.51 Lakh
+268,2011,Ford,Figo,AP37,manual,diesel,110.5K km,2.09 Lakh
+269,2022,Honda,City,TS08,manual,petrol,45.5K km,10.75 Lakh
+270,2023,Nissan,Magnite,AP39,automatic,petrol,86.5K km,7.13 Lakh
+271,2025,Tata,Curvv,TG08,manual,diesel,18.5K km,14.81 Lakh
+272,2014,Hyundai,Grand i10,AP16,manual,petrol,80K km,3.52 Lakh
+273,2018,Renault,Kwid,TS08,automatic,petrol,100K km,3.02 Lakh
+274,2021,Renault,Triber,TS08,automatic,petrol,36.5K km,6.45 Lakh
+275,2017,Maruti,Baleno,AP16,manual,petrol,103K km,4.60 Lakh
+276,2019,Hyundai,Creta,TS09,automatic,diesel,67K km,9.76 Lakh
+277,2013,Volkswagen,Vento,AP11,manual,diesel,117K km,4.03 Lakh
+278,2018,Hyundai,Creta,TS09,manual,diesel,121.5K km,8.01 Lakh
+279,2021,Mahindra,XUV 300,TS07,manual,petrol,36.5K km,9.85 Lakh
+280,2019,Tata,Harrier,TS09,manual,diesel,89.5K km,10.98 Lakh
+281,2023,Honda,Elevate,TS08,automatic,petrol,32K km,14.56 Lakh
+282,2014,Hyundai,Grand i10,TS13,manual,petrol,83.5K km,3.55 Lakh
+283,2023,MG,Astor,TS07,automatic,petrol,12K km,14.62 Lakh
+284,2016,Hyundai,Grand i10,TS09,automatic,petrol,102.5K km,3.69 Lakh
+285,2022,Maruti,S-Presso,TS08,manual,petrol,10.5K km,4.51 Lakh
+286,2022,Volkswagen,Virtus,TS10,manual,petrol,12K km,10.73 Lakh
+287,2023,Honda,Elevate,TS07,manual,petrol,15K km,13.75 Lakh
+288,2018,Hyundai,Grand i10,TS07,manual,petrol,89.5K km,4.32 Lakh
+289,2017,Ford,Figo Aspire,TS07,manual,petrol,50K km,4.23 Lakh
+290,2012,Hyundai,i10,AP28,manual,petrol,39.5K km,2.58 Lakh
+291,2014,Hyundai,i10,TS07,manual,petrol,91K km,2.73 Lakh
+292,2022,Hyundai,Grand i10 Nios,AP39,automatic,petrol,19.5K km,6.46 Lakh
+293,2019,Tata,Tigor,TS07,automatic,petrol,100.5K km,4.39 Lakh
+294,2018,Maruti,Alto K10,TS15,manual,petrol,96.5K km,2.48 Lakh
+295,2022,Volkswagen,Taigun,AP39,automatic,petrol,43K km,12.59 Lakh
+296,2016,Hyundai,Elite i20,TS08,manual,diesel,97K km,5.55 Lakh
+297,2019,Maruti,Wagon R 1.0,TS08,automatic,petrol,53K km,4.23 Lakh
+298,2020,Kia,Seltos,TS09,automatic,diesel,80.5K km,12.70 Lakh
+299,2023,Volkswagen,Virtus,TS07,manual,petrol,45.5K km,11.65 Lakh
+300,2022,Mahindra,Thar,TS08,automatic,diesel,96K km,11.52 Lakh
+301,2018,Renault,Kwid,TS08,manual,petrol,38K km,3.03 Lakh
+302,2014,Hyundai,Grand i10,AP03,manual,petrol,90.5K km,3.23 Lakh
+303,2020,Honda,City,AP39,manual,petrol,58K km,9.21 Lakh
+304,2011,Hyundai,i10,AP28,manual,petrol,83.5K km,2.27 Lakh
+305,2013,Hyundai,i10,AP29,manual,petrol,47.5K km,2.69 Lakh
+306,2023,MG,Hector Plus,AP39,manual,diesel,26K km,18.81 Lakh
+307,2024,Maruti,Grand Vitara,TS15,manual,petrol,9.5K km,14.29 Lakh
+308,2016,Hyundai,Elite i20,TS09,manual,petrol,129.5K km,4.18 Lakh
+309,2013,Maruti,Swift,AP31,manual,petrol,51K km,3.20 Lakh
+310,2013,Ford,Figo,AP29,manual,diesel,115.5K km,2.50 Lakh
+311,2018,Hyundai,Elite i20,AP26,manual,petrol,38K km,5.58 Lakh
+312,2018,Hyundai,Elite i20,TS08,manual,petrol,104K km,4.95 Lakh
+313,2018,Honda,City,TS09,automatic,petrol,60.5K km,9.02 Lakh
+314,2018,Maruti,Celerio,TS09,automatic,petrol,23.5K km,4.54 Lakh
+315,2024,Tata,Curvv,TG09,manual,petrol,13.5K km,12.24 Lakh
+316,2023,Skoda,Kushaq,TS13,manual,petrol,37K km,13.68 Lakh
+317,2023,Maruti,Celerio,TS15,manual,petrol,6.5K km,5.42 Lakh
+318,2022,Renault,Kiger,TS08,automatic,petrol,44.5K km,7.87 Lakh
+319,2017,Maruti,Dzire,TS07,automatic,petrol,118K km,5.18 Lakh
+320,2016,Maruti,Baleno,TS09,automatic,petrol,90.5K km,4.52 Lakh
+321,2016,Maruti,S-Cross,TS10,manual,diesel,131K km,4.68 Lakh
+322,2012,Honda,Brio,AP28,manual,petrol,72.5K km,2.50 Lakh
+323,2021,Maruti,Swift,TS15,automatic,petrol,95.5K km,6.29 Lakh
+324,2019,Mahindra,XUV 300,TS07,automatic,diesel,65K km,8.81 Lakh
+325,2022,Maruti,Alto 800,TS08,manual,petrol,44.5K km,3.61 Lakh
+326,2017,Maruti,Alto K10,AP31,manual,petrol,44K km,2.89 Lakh
+327,2015,Maruti,Celerio,TS06,manual,petrol,144.5K km,2.75 Lakh
+328,2012,Maruti,Wagon R 1.0,AP29,manual,cng,113.5K km,2.51 Lakh
+329,2022,Maruti,XL6,TS30,manual,petrol,43K km,10.18 Lakh
+330,2025,Tata,Curvv,TG08,manual,diesel,27.5K km,13.81 Lakh
+331,2022,Volkswagen,Taigun,TS07,manual,petrol,56.5K km,10.63 Lakh
+332,2017,Hyundai,Elite i20,AP16,manual,diesel,122K km,5.01 Lakh
+333,2014,Honda,Amaze,TS08,manual,petrol,98K km,3.12 Lakh
+334,2018,Hyundai,Grand i10,TS07,automatic,petrol,42K km,5.05 Lakh
+335,2022,Kia,Carens,TS10,manual,petrol,56K km,13.16 Lakh
+336,2021,Nissan,Magnite,TS08,automatic,petrol,32K km,7.20 Lakh
+337,2016,Hyundai,Creta,AP37,manual,diesel,97.5K km,7.51 Lakh
+338,2017,Honda,Brio,TS13,manual,petrol,31.5K km,4.52 Lakh
+339,2012,Hyundai,i10,AP10,manual,petrol,39K km,2.50 Lakh
+340,2019,Maruti,Eeco,TS03,manual,petrol,14K km,4.62 Lakh
+341,2019,Hyundai,Grand i10,TS08,automatic,petrol,75.5K km,4.66 Lakh
+342,2022,Renault,Kiger,TS07,automatic,petrol,27K km,7.63 Lakh
+343,2020,Hyundai,Grand i10,TS07,manual,petrol,19K km,5.58 Lakh
+344,2013,Maruti,Swift Dzire,AP10,manual,diesel,94.5K km,4.13 Lakh
+345,2023,Renault,Kiger,TS07,automatic,petrol,18K km,7.44 Lakh
+346,2014,Hyundai,Verna,TS09,automatic,petrol,129.5K km,4.47 Lakh
+347,2019,Renault,Kwid,AP39,manual,petrol,51K km,3.33 Lakh
+348,2018,Maruti,Ignis,TS07,manual,petrol,71K km,4 Lakh
+349,2022,Honda,City,AP39,automatic,petrol,88.5K km,9.75 Lakh
+350,2022,Hyundai,Venue,TS08,manual,petrol,34K km,8.13 Lakh
+351,2018,Renault,Kwid,TS08,manual,petrol,109.5K km,2.84 Lakh
+352,2022,Hyundai,New i20,TS09,manual,diesel,33.5K km,8.87 Lakh
+353,2013,Maruti,Wagon R 1.0,AP28,manual,cng,93K km,2.77 Lakh
+354,2017,Hyundai,Creta,TS08,automatic,petrol,64.5K km,8.45 Lakh
+355,2017,Maruti,Alto 800,TS07,manual,petrol,96K km,2.38 Lakh
+356,2016,Hyundai,Grand i10,TS07,manual,petrol,47.5K km,3.96 Lakh
+357,2018,Maruti,Celerio,TS07,automatic,petrol,51K km,3.75 Lakh
+358,2017,Ford,Figo,TS03,manual,diesel,70.5K km,4.32 Lakh
+359,2023,Hyundai,Verna,TS08,manual,petrol,36.5K km,12.42 Lakh
+360,2014,Hyundai,Grand i10,TS07,automatic,petrol,109K km,3.53 Lakh
+361,2017,Maruti,Celerio,TS07,automatic,petrol,55K km,4.06 Lakh
+362,2019,Hyundai,Elite i20,TS10,automatic,petrol,67K km,6.40 Lakh
+363,2012,Hyundai,i20,AP28,manual,diesel,97.5K km,3.38 Lakh
+364,2022,Hyundai,Venue,TS29,manual,petrol,67K km,7.50 Lakh
+365,2017,Maruti,Celerio,TS08,automatic,petrol,45K km,4.06 Lakh
+366,2016,Hyundai,i10,TS08,manual,petrol,59K km,3.44 Lakh
+367,2024,Mahindra,XUV700,TG10,manual,petrol,26K km,19.47 Lakh
+368,2017,Maruti,Dzire,AP16,manual,petrol,115.5K km,4.80 Lakh
+369,2022,Kia,Seltos,TS08,automatic,diesel,97K km,11.69 Lakh
+370,2015,Hyundai,Grand i10,AP21,manual,petrol,72.5K km,3.49 Lakh
+371,2023,Kia,Carens,TS07,automatic,petrol,30.5K km,13.81 Lakh
+372,2022,Maruti,Alto 800,AP39,manual,petrol,17.5K km,3.54 Lakh
+373,2023,Nissan,Magnite,TS07,manual,petrol,41K km,6.33 Lakh
+374,2019,Hyundai,Verna,TS07,manual,petrol,33.5K km,8.05 Lakh
+375,2017,Hyundai,Creta,AP16,automatic,petrol,64K km,8.42 Lakh
+376,2021,Maruti,S-Presso,TS07,manual,petrol,73.5K km,3.40 Lakh
+377,2022,Kia,Seltos,TS10,automatic,petrol,71.5K km,13.72 Lakh
+378,2020,Tata,Nexon,TS10,automatic,petrol,43K km,8.49 Lakh
+379,2023,Maruti,Brezza,AP39,manual,petrol,35.5K km,10.65 Lakh
+380,2013,Nissan,Sunny,AP24,manual,diesel,125.5K km,2.89 Lakh
+381,2013,Hyundai,i20,AP31,manual,diesel,76K km,3.60 Lakh
+382,2021,Maruti,Baleno,TS07,automatic,petrol,115K km,5.90 Lakh
+383,2021,Honda,Jazz,AP39,automatic,petrol,73K km,7.30 Lakh
+384,2023,Mahindra,Scorpio N,TS23,manual,petrol,85.5K km,15.56 Lakh
+385,2017,Hyundai,Elite i20,TS03,manual,diesel,108.5K km,5.28 Lakh
+386,2021,Maruti,Baleno,TS07,automatic,petrol,118K km,5.63 Lakh
+387,2018,Renault,Kwid,AP07,manual,petrol,53.5K km,2.90 Lakh
+388,2020,MG,Hector,TS09,manual,diesel,74.5K km,11.70 Lakh
+389,2023,Volkswagen,Virtus,TS28,manual,petrol,16.5K km,11.31 Lakh
+390,2017,Maruti,Dzire,TS09,automatic,diesel,103K km,6.38 Lakh
+391,2016,Mahindra,KUV100,TS07,manual,petrol,54.5K km,3.42 Lakh
+392,2016,Hyundai,Elite i20,AP26,manual,petrol,100.5K km,4.49 Lakh
+393,2020,Hyundai,Verna,TS07,automatic,petrol,53K km,10.50 Lakh
+394,2021,Maruti,Wagon R 1.2,AP39,automatic,petrol,34K km,4.96 Lakh
+395,2022,Honda,City,TS08,manual,petrol,22K km,9.02 Lakh
+396,2018,Maruti,Alto K10,AP07,manual,petrol,123.5K km,2.58 Lakh
+397,2019,Maruti,Baleno,TS07,manual,petrol,38K km,5.85 Lakh
+398,2023,Mahindra,Scorpio N,TS07,automatic,diesel,35.5K km,22.58 Lakh
+399,2017,Maruti,Celerio,TS11,automatic,petrol,50K km,4.14 Lakh
+400,2014,Honda,City,AP28,manual,petrol,95.5K km,4.53 Lakh
+401,2022,MG,Astor,AP39,automatic,petrol,29K km,9.17 Lakh
+402,2016,Renault,Kwid,TS07,manual,petrol,107.5K km,2.43 Lakh
+403,2022,Skoda,Slavia,TS07,manual,petrol,37K km,10.19 Lakh
+404,2012,Ford,Figo,AP28,manual,diesel,93K km,2.38 Lakh
+405,2018,Honda,Amaze,TS07,automatic,diesel,108K km,5.99 Lakh
+406,2017,Hyundai,Elite i20,TS08,manual,petrol,120K km,4.62 Lakh
+407,2021,Ford,Figo Aspire,AP39,manual,petrol,39K km,5.87 Lakh
+408,2016,Ford,EcoSport,TS07,manual,petrol,43.5K km,5.92 Lakh
+409,2018,Hyundai,Eon,AP31,manual,petrol,52.5K km,2.68 Lakh
+410,2022,Hyundai,Venue,TS10,manual,diesel,65K km,9.93 Lakh
+411,2020,Tata,Nexon,AP39,manual,petrol,40.5K km,7.88 Lakh
+412,2022,Hyundai,New Santro 1.1,AP39,manual,petrol,25.5K km,4.99 Lakh
+413,2017,Hyundai,Xcent,AP07,manual,petrol,74K km,4.17 Lakh
+414,2022,Mahindra,Thar,TS08,automatic,petrol,21K km,13.12 Lakh
+415,2016,Hyundai,i10,TS07,manual,petrol,75K km,2.87 Lakh
+416,2016,Maruti,S-Cross,AP40,manual,diesel,100K km,6.22 Lakh
+417,2012,Hyundai,i20,AP28,manual,diesel,145K km,2.68 Lakh
+418,2022,Hyundai,Venue,TS09,manual,petrol,16K km,8.99 Lakh
+419,2022,Renault,Kiger,TS09,automatic,petrol,50.5K km,6.30 Lakh
+420,2023,Hyundai,Creta,TS07,manual,petrol,46K km,13.29 Lakh
+421,2019,Skoda,Rapid,TS09,manual,diesel,118.5K km,7.12 Lakh
+422,2022,Maruti,Alto 800,AP39,manual,petrol,44.5K km,3.23 Lakh
+423,2018,Maruti,Baleno,TS07,automatic,petrol,60.5K km,6.16 Lakh
+424,2023,Maruti,S-Presso,TS02,manual,petrol,33K km,4.06 Lakh
+425,2012,Hyundai,i10,AP16,manual,petrol,54.5K km,2.76 Lakh
+426,2022,Hyundai,Venue,TS31,manual,diesel,63.5K km,9.73 Lakh
+427,2023,Renault,Triber,TS07,automatic,petrol,19.5K km,7.21 Lakh
+428,2016,Hyundai,Grand i10,AP30,manual,petrol,86K km,3.77 Lakh
+429,2015,Maruti,Swift Dzire,TS10,manual,diesel,84.5K km,4.85 Lakh
+430,2021,Hyundai,Verna,TS07,automatic,petrol,36K km,11.25 Lakh
+431,2023,Volkswagen,Virtus,TS09,manual,petrol,70.5K km,11.39 Lakh
+432,2019,Renault,Kwid,TS08,automatic,petrol,33K km,3.83 Lakh
+433,2020,MG,Hector,TS02,manual,diesel,93.5K km,11.16 Lakh
+434,2021,Maruti,Baleno,TS10,automatic,petrol,40K km,6.73 Lakh
+435,2018,Mahindra,TUV300,TS08,manual,diesel,95K km,5.96 Lakh
+436,2023,Skoda,Slavia,TS07,manual,petrol,11K km,9.98 Lakh
+437,2011,Maruti,Alto K10,AP29,manual,petrol,26.5K km,1.94 Lakh
+438,2018,Maruti,Wagon R,AP16,manual,petrol,67.5K km,3.30 Lakh
+439,2022,Skoda,Slavia,TS05,automatic,petrol,61.5K km,11.55 Lakh
+440,2011,Hyundai,i10,AP10,manual,petrol,19.5K km,2.68 Lakh
+441,2019,Datsun,Redi-GO,TS08,manual,petrol,49.5K km,2.49 Lakh
+442,2024,Mahindra,Thar,TG08,automatic,petrol,24.5K km,14.42 Lakh
+443,2017,Datsun,Redi-GO,TS09,manual,petrol,45K km,2.21 Lakh
+444,2017,Nissan,Micra Active,TS07,manual,petrol,100K km,2.98 Lakh
+445,2021,Kia,Seltos,TS07,automatic,diesel,122K km,12.21 Lakh
+446,2024,Maruti,XL6,TS07,manual,petrol,70K km,10.49 Lakh
+447,2020,Tata,Nexon,TS15,manual,petrol,69K km,7.11 Lakh
+448,2011,Hyundai,i10,AP29,automatic,petrol,101K km,2.74 Lakh
+449,2022,Kia,Seltos,TS08,automatic,petrol,30K km,14.96 Lakh
+450,2019,MG,Hector,TS07,manual,diesel,77.5K km,11.42 Lakh
+451,2012,Maruti,Wagon R 1.0,AP28,manual,cng,72K km,2.66 Lakh
+452,2022,Skoda,Kushaq,TS22,automatic,petrol,34K km,13.06 Lakh
+453,2016,Maruti,Baleno,TS08,manual,petrol,39K km,5.32 Lakh
+454,2022,Kia,Seltos,TS08,automatic,diesel,95.5K km,13.53 Lakh
+455,2020,Kia,Seltos,AP39,manual,petrol,40.5K km,10.12 Lakh
+456,2020,Renault,Kwid,TS07,manual,petrol,116.5K km,2.89 Lakh
+457,2018,Maruti,Celerio,TS07,automatic,petrol,85.5K km,3.62 Lakh
+458,2023,Maruti,Ignis,AP40,manual,petrol,13K km,4.85 Lakh
+459,2021,Renault,Kiger,TS26,automatic,petrol,75.5K km,6.64 Lakh
+460,2018,Maruti,Swift,TS11,automatic,diesel,90K km,5.93 Lakh
+461,2015,Tata,Zest,TS10,manual,petrol,83K km,3.27 Lakh
+462,2021,Honda,WR-V,TS16,manual,diesel,49K km,8.58 Lakh
+463,2021,Skoda,Kushaq,AP39,automatic,petrol,56.5K km,11.31 Lakh
+464,2018,Renault,Kwid,TS07,automatic,petrol,56.5K km,3.22 Lakh
+465,2016,Hyundai,Creta,AP31,manual,diesel,98.5K km,7.56 Lakh
+466,2024,Maruti,Celerio,TG07,manual,petrol,27K km,5.23 Lakh
+467,2019,Renault,Kwid,TS30,manual,petrol,63.5K km,3.12 Lakh
+468,2017,Maruti,Dzire,TS07,automatic,diesel,79.5K km,6.01 Lakh
+469,2022,Maruti,S-Presso,TS08,automatic,petrol,35.5K km,4.06 Lakh
+470,2018,Datsun,Redi-GO,TS08,automatic,petrol,83.5K km,2.55 Lakh
+471,2019,Tata,Nexon,TS09,automatic,diesel,45K km,7.38 Lakh
+472,2023,Maruti,XL6,TS08,manual,petrol,32.5K km,11.50 Lakh
+473,2018,Skoda,Octavia,TS09,automatic,diesel,78.5K km,14.63 Lakh
+474,2016,Honda,Jazz,TS10,manual,petrol,139K km,4.01 Lakh
+475,2021,Maruti,Ignis,TS07,manual,petrol,33K km,5.55 Lakh
+476,2021,Maruti,Baleno,TS11,automatic,petrol,89.5K km,6.69 Lakh
+477,2023,Honda,Amaze,AP39,manual,petrol,23K km,7.32 Lakh
+478,2022,Maruti,Wagon R 1.2,AP39,manual,petrol,28.5K km,4.69 Lakh
+479,2022,Kia,Seltos,TS07,manual,petrol,35K km,10.34 Lakh
+480,2014,Maruti,Alto 800,AP31,manual,petrol,76K km,1.96 Lakh
+481,2018,Maruti,S-Cross,TS07,manual,diesel,106.5K km,7.12 Lakh
+482,2022,Skoda,Slavia,TS08,automatic,petrol,37.5K km,14.75 Lakh
+483,2021,Kia,Sonet,TS07,manual,petrol,33.5K km,7.93 Lakh
+484,2011,Maruti,Alto K10,AP11,manual,petrol,26.5K km,1.99 Lakh
+485,2013,Volkswagen,Vento,AP28,manual,diesel,130K km,4.01 Lakh
+486,2017,Maruti,Dzire,AP37,automatic,diesel,69.5K km,6.09 Lakh
+487,2023,Volkswagen,Taigun,AP39,automatic,petrol,37K km,12.25 Lakh
+488,2023,Skoda,Kushaq,TS07,manual,petrol,25K km,11.08 Lakh
+489,2022,Kia,Seltos,AP39,manual,petrol,80K km,9.81 Lakh
+490,2016,Hyundai,Eon,TS09,manual,petrol,63.5K km,2.50 Lakh
+491,2017,Hyundai,Elite i20,TS08,manual,petrol,49.5K km,4.79 Lakh
+492,2016,Hyundai,Grand i10,TS07,manual,petrol,96.5K km,3.65 Lakh
+493,2013,Maruti,Swift,AP11,manual,petrol,115K km,3.08 Lakh
+494,2021,Hyundai,Venue,AP39,manual,diesel,74K km,8.01 Lakh
+495,2016,Hyundai,Elite i20,TS11,manual,petrol,148.5K km,4.72 Lakh
+496,2021,Maruti,Alto 800,TS10,manual,petrol,24.5K km,3.50 Lakh
+497,2017,Volkswagen,Ameo,TS09,manual,diesel,136K km,3.54 Lakh
+498,2018,Maruti,Vitara Brezza,TS08,automatic,diesel,75.5K km,7.58 Lakh
+499,2023,MG,Hector,AP40,automatic,petrol,47.5K km,17.84 Lakh
+500,2014,Hyundai,Xcent,TS08,automatic,petrol,55.5K km,4.61 Lakh
+501,2022,Toyota,Urban Cruiser Hyryder,TS07,manual,petrol,46K km,11.11 Lakh
+502,2022,Maruti,Ignis,TS09,manual,petrol,36K km,5.01 Lakh
+503,2023,Maruti,Ignis,TS08,manual,petrol,20.5K km,5.73 Lakh
+504,2014,Honda,Amaze,AP10,manual,petrol,48K km,3.60 Lakh
+505,2017,Maruti,Baleno,AP37,manual,petrol,68K km,4.77 Lakh
+506,2023,Maruti,Alto 800,TS09,manual,petrol,5.5K km,4.14 Lakh
+507,2018,Hyundai,Grand i10,TS07,manual,petrol,39K km,4.20 Lakh
+508,2016,Honda,Jazz,TS11,manual,petrol,113.5K km,3.86 Lakh
+509,2023,Volkswagen,Taigun,TS07,automatic,petrol,41.5K km,12.48 Lakh
+510,2018,Hyundai,Creta,TS10,manual,petrol,50.5K km,9.49 Lakh
+511,2023,Hyundai,Verna,AP39,automatic,petrol,70K km,13.91 Lakh
+512,2018,Tata,Nexon,TS15,automatic,petrol,116.5K km,6.30 Lakh
+513,2015,Hyundai,i10,AP31,manual,petrol,47.5K km,3.12 Lakh
+514,2021,Hyundai,Creta,TS13,automatic,petrol,31K km,13.99 Lakh
+515,2021,Toyota,Glanza,TS08,automatic,petrol,91.5K km,6.32 Lakh
+516,2023,Maruti,Brezza,TS25,manual,petrol,39.5K km,10.57 Lakh
+517,2021,Hyundai,Creta,TS10,manual,petrol,73.5K km,9.48 Lakh
+518,2017,Renault,Kwid,TS07,automatic,petrol,39.5K km,2.84 Lakh
+519,2022,Kia,Carens,TS07,automatic,diesel,50.5K km,14.54 Lakh
+520,2021,Kia,Sonet,TS07,manual,petrol,66K km,7.04 Lakh
+521,2021,Hyundai,Alcazar,AP39,automatic,petrol,95K km,13.20 Lakh
+522,2022,Kia,Sonet,TS19,manual,diesel,59.5K km,8.70 Lakh
+523,2018,Ford,Freestyle,TS07,manual,diesel,108.5K km,4.46 Lakh
+524,2024,Mahindra,XUV700,TG07,manual,petrol,17.5K km,19.53 Lakh
+525,2016,Ford,Figo Aspire,TS10,manual,petrol,93K km,3.44 Lakh
+526,2018,Maruti,Wagon R 1.0,TS08,automatic,petrol,69.5K km,3.94 Lakh
+527,2014,Hyundai,Eon,AP28,manual,petrol,103K km,2.15 Lakh
+528,2023,Volkswagen,Taigun,TS07,automatic,petrol,47.5K km,10.16 Lakh
+529,2020,Renault,Kwid,AP39,automatic,petrol,49K km,3.11 Lakh
+530,2021,Datsun,Redi-GO,TS04,manual,petrol,57K km,2.81 Lakh
+531,2022,Honda,City,AP39,manual,petrol,24K km,10.82 Lakh
+532,2019,Ford,Figo,TS07,manual,diesel,121.5K km,4.75 Lakh
+533,2022,Maruti,XL6,TS13,manual,petrol,32K km,9.99 Lakh
+534,2019,Hyundai,Elite i20,AP39,manual,petrol,83K km,4.80 Lakh
+535,2019,Maruti,Alto 800,AP35,manual,petrol,63K km,2.54 Lakh
+536,2014,Hyundai,Grand i10,AP10,manual,petrol,41.5K km,3.61 Lakh
+537,2021,Maruti,Baleno,AP39,manual,petrol,67.5K km,6.35 Lakh
+538,2014,Hyundai,i10,TS12,manual,petrol,45K km,2.76 Lakh
+539,2013,Honda,Amaze,AP28,automatic,petrol,93.5K km,3.92 Lakh
+540,2023,Mahindra,Scorpio N,TS09,automatic,diesel,49.5K km,20.71 Lakh
+541,2022,Maruti,Brezza,AP39,automatic,petrol,28.5K km,10.29 Lakh
+542,2018,Maruti,Baleno,TS09,automatic,petrol,117K km,5.26 Lakh
+543,2024,Maruti,Swift,TG11,automatic,petrol,8.5K km,7.29 Lakh
+544,2015,Hyundai,Grand i10,AP21,manual,petrol,73.5K km,3.82 Lakh
+545,2022,Hyundai,Verna,TS15,automatic,petrol,34K km,10.12 Lakh
+546,2018,Maruti,Baleno,AP05,manual,petrol,115.5K km,4.43 Lakh
+547,2023,Renault,Triber,TS08,automatic,petrol,44K km,6.36 Lakh
+548,2021,Maruti,XL6,TS07,automatic,petrol,43.5K km,10.06 Lakh
+549,2016,Maruti,Swift,AP31,manual,petrol,81.5K km,4.11 Lakh
+550,2018,Maruti,Ciaz,TS10,automatic,petrol,96K km,5.96 Lakh
+551,2022,Maruti,Brezza,TS07,automatic,petrol,37.5K km,10.06 Lakh
+552,2022,Tata,Tigor,AP39,manual,petrol,48K km,5.76 Lakh
+553,2021,Mahindra,Thar,TS09,automatic,petrol,54.5K km,10.35 Lakh
+554,2019,Hyundai,Creta,TS11,manual,diesel,47.5K km,8.95 Lakh
+555,2018,Hyundai,Elite i20,TS15,manual,petrol,73.5K km,5.43 Lakh
+556,2018,Renault,Kwid,TS09,automatic,petrol,93.5K km,2.69 Lakh
+557,2023,Renault,Triber,TS08,automatic,petrol,16K km,6.26 Lakh
+558,2023,Kia,Sonet,TS13,manual,petrol,8.5K km,10.63 Lakh
+559,2013,Ford,Figo,AP09,manual,diesel,135K km,2.22 Lakh
+560,2019,Hyundai,Grand i10,TS10,manual,petrol,29K km,4.81 Lakh
+561,2015,Ford,EcoSport,TS12,manual,diesel,81.5K km,4.79 Lakh
+562,2018,Renault,Kwid,TS07,automatic,petrol,56.5K km,3.06 Lakh
+563,2022,Mahindra,Scorpio,AP40,manual,diesel,52.5K km,13.84 Lakh
+564,2015,Maruti,Alto 800,TS03,manual,petrol,95K km,2.29 Lakh
+565,2011,Maruti,Swift Dzire,AP09,manual,petrol,89K km,2.35 Lakh
+566,2019,Hyundai,Creta,TS08,automatic,diesel,55K km,11.18 Lakh
+567,2017,Hyundai,Elite i20,AP07,manual,petrol,88.5K km,5.02 Lakh
+568,2022,Maruti,S-Presso,TS07,automatic,petrol,21.5K km,4.67 Lakh
+569,2012,Maruti,Swift,AP09,manual,diesel,94K km,3.75 Lakh
+570,2023,Hyundai,Venue,TS13,manual,petrol,55K km,7.38 Lakh
+571,2020,Renault,Triber,TS26,manual,petrol,112K km,4.61 Lakh
+572,2020,Hyundai,Verna,TS07,automatic,petrol,76.5K km,9.67 Lakh
+573,2022,Skoda,Kushaq,TS07,automatic,petrol,36.5K km,12.05 Lakh
+574,2014,Maruti,Ritz,TS15,manual,petrol,109.5K km,2.43 Lakh
+575,2023,Hyundai,Creta,TS08,automatic,petrol,24.5K km,15.18 Lakh
+576,2024,Volkswagen,Taigun,TG09,manual,petrol,9K km,12.12 Lakh
+577,2016,Hyundai,Elite i20,TS08,manual,petrol,38.5K km,5.36 Lakh
+578,2022,Skoda,Slavia,TS08,automatic,petrol,78.5K km,12.97 Lakh
+579,2019,Renault,Kwid,TS08,automatic,petrol,63.5K km,3.18 Lakh
+580,2023,Volkswagen,Virtus,TS07,automatic,petrol,79.5K km,12.77 Lakh
+581,2021,Nissan,Magnite,TS07,manual,petrol,90.5K km,5.55 Lakh
+582,2018,Skoda,Octavia,TS09,automatic,diesel,122K km,12.08 Lakh
+583,2019,Hyundai,Creta,AP39,automatic,diesel,91.5K km,10.12 Lakh
+584,2020,Maruti,Alto 800,TS15,manual,petrol,43K km,2.88 Lakh
+585,2018,Renault,Kwid,AP31,automatic,petrol,61.5K km,3.23 Lakh
+586,2016,Ford,EcoSport,TS09,manual,diesel,88K km,5.90 Lakh
+587,2020,Renault,Triber,TS07,manual,petrol,67K km,4.50 Lakh
+588,2023,Kia,Sonet,AP39,manual,diesel,28.5K km,10.23 Lakh
+589,2018,Skoda,Rapid,AP16,automatic,diesel,76K km,6.25 Lakh
+590,2022,Hyundai,Venue,TS11,manual,petrol,24K km,8.15 Lakh
+591,2018,Maruti,Dzire,AP31,automatic,diesel,97.5K km,5.75 Lakh
+592,2021,Tata,Nexon,TS09,automatic,diesel,50.5K km,9.52 Lakh
+593,2018,Maruti,Swift,TS09,automatic,petrol,32K km,5.84 Lakh
+594,2011,Maruti,Alto K10,AP11,manual,petrol,14.5K km,2 Lakh
+595,2018,Hyundai,Grand i10,TS13,automatic,petrol,97K km,4.43 Lakh
+596,2018,Hyundai,Elite i20,AP26,manual,petrol,95K km,4.92 Lakh
+597,2021,Nissan,Magnite,TS28,manual,petrol,69K km,6.23 Lakh
+598,2012,Maruti,Swift,AP29,manual,diesel,111.5K km,3.21 Lakh
+599,2015,Hyundai,i10,TS07,manual,petrol,52.5K km,3.02 Lakh
+600,2023,Hyundai,Venue,TS07,manual,petrol,8K km,10.24 Lakh
+601,2021,MG,Hector,TS07,automatic,petrol,48.5K km,13.45 Lakh
+602,2016,Maruti,Swift,TS08,manual,petrol,94.5K km,4.07 Lakh
+603,2014,Volkswagen,Polo,TS07,manual,diesel,145K km,3.67 Lakh
+604,2022,Hyundai,Tucson,AP39,automatic,petrol,19K km,25.24 Lakh
+605,2019,Hyundai,Grand i10,TS07,manual,petrol,119K km,3.95 Lakh
+606,2017,Hyundai,Elite i20,TS07,manual,petrol,64.5K km,5.04 Lakh
+607,2018,Maruti,Baleno,TS09,automatic,petrol,78K km,5.10 Lakh
+608,2023,Hyundai,Alcazar,AP40,automatic,petrol,29.5K km,18.35 Lakh
+609,2014,Hyundai,Grand i10,AP10,automatic,petrol,58K km,3.96 Lakh
+610,2023,Maruti,Eeco,TS13,manual,petrol,17.5K km,5.25 Lakh
+611,2023,Volkswagen,Taigun,TS09,automatic,petrol,27K km,13.26 Lakh
+612,2022,Maruti,Brezza,TS09,manual,petrol,61K km,9.15 Lakh
+613,2021,Maruti,XL6,AP39,automatic,petrol,34K km,9.62 Lakh
+614,2022,Hyundai,Venue,TS07,manual,petrol,23.5K km,7.86 Lakh
+615,2018,Maruti,Baleno,TS08,automatic,petrol,121K km,5.06 Lakh
+616,2017,Ford,EcoSport,TS06,manual,diesel,131K km,4.80 Lakh
+617,2020,Ford,Figo Aspire,TS15,manual,petrol,38K km,5.45 Lakh
+618,2020,Maruti,Swift,AP39,automatic,diesel,106K km,5.62 Lakh
+619,2017,Maruti,Wagon R 1.0,AP03,automatic,petrol,84.5K km,3.48 Lakh
+620,2021,Honda,City,TS07,automatic,petrol,80.5K km,9.70 Lakh
+621,2020,Maruti,Vitara Brezza,TS08,automatic,petrol,55.5K km,8.01 Lakh
+622,2017,Honda,WR-V,AP31,manual,petrol,57.5K km,5.03 Lakh
+623,2022,Mahindra,Thar,TS03,automatic,petrol,28.5K km,11.92 Lakh
+624,2020,Hyundai,Creta,TS10,automatic,diesel,75.5K km,11.12 Lakh
+625,2017,Mahindra,TUV300,TS08,manual,diesel,88.5K km,5.89 Lakh
+626,2016,Maruti,Swift,AP05,manual,petrol,82.5K km,4.07 Lakh
+627,2021,Tata,Nexon,AP39,manual,petrol,43K km,7.51 Lakh
+628,2023,Volkswagen,Taigun,TS08,manual,petrol,34.5K km,9.64 Lakh
+629,2024,Volkswagen,Taigun,TG08,automatic,petrol,37K km,12.42 Lakh
+630,2021,Hyundai,New Santro 1.1,AP39,manual,petrol+cng,46.5K km,5.06 Lakh
+631,2019,Renault,Kwid,TS09,manual,petrol,59K km,3.19 Lakh
+632,2025,Hyundai,Creta,TG07,automatic,diesel,80.5K km,15.83 Lakh
+633,2017,Maruti,Wagon R 1.0,TS07,automatic,petrol,119K km,3.23 Lakh
+634,2012,Maruti,Swift,AP28,manual,petrol,62.5K km,3.28 Lakh
+635,2013,Maruti,Swift Dzire,AP28,automatic,petrol,42.5K km,3.62 Lakh
+636,2011,Hyundai,i10,AP28,manual,petrol,97K km,2.29 Lakh
+637,2016,Maruti,Alto 800,TS08,manual,petrol,90K km,2.17 Lakh
+638,2016,Mahindra,TUV300,TS09,manual,diesel,88K km,5.50 Lakh
+639,2022,Mahindra,XUV700,TS12,automatic,diesel,51K km,17.10 Lakh
+640,2023,Honda,Elevate,AP40,manual,petrol,9.5K km,13.68 Lakh
+641,2022,Hyundai,Alcazar,TS07,automatic,petrol,35K km,15.45 Lakh
+642,2019,Honda,WR-V,TS07,manual,cng,46.5K km,6.76 Lakh
+643,2023,Maruti,Celerio,TS07,manual,petrol,28K km,4.89 Lakh
+644,2017,Hyundai,Creta,TS07,automatic,petrol,109K km,7.43 Lakh
+645,2022,Maruti,Vitara Brezza,TS13,automatic,petrol,51.5K km,9.49 Lakh
+646,2018,Maruti,Baleno,AP31,manual,petrol,67.5K km,5.35 Lakh
+647,2022,Hyundai,New Santro 1.1,TS28,manual,petrol,36.5K km,4.55 Lakh
+648,2019,Maruti,Swift,TS07,manual,petrol,113.5K km,4.80 Lakh
+649,2018,Maruti,Baleno,AP31,manual,petrol,78K km,5.02 Lakh
+650,2018,Hyundai,Creta,TS08,automatic,petrol,74K km,9.26 Lakh
+651,2018,Maruti,Alto 800,AP31,manual,petrol,83K km,2.39 Lakh
+652,2023,Mahindra,XUV700,AP40,automatic,petrol,17.5K km,17.03 Lakh
+653,2016,Hyundai,Elite i20,AP30,manual,petrol,128.5K km,4.63 Lakh
+654,2021,Hyundai,Creta,TS09,automatic,diesel,48K km,15.07 Lakh
+655,2022,Volkswagen,Virtus,TS07,automatic,petrol,45.5K km,10.79 Lakh
+656,2021,Tata,Nexon,TS08,manual,petrol,98K km,7.03 Lakh
+657,2019,Maruti,Alto 800,TS34,manual,petrol,92K km,2.68 Lakh
+658,2017,Ford,EcoSport,TS10,manual,diesel,126.5K km,4.65 Lakh
+659,2023,Maruti,Brezza,TS11,manual,petrol,36.5K km,9.76 Lakh
+660,2023,Maruti,Grand Vitara,TS08,manual,petrol,14K km,12.61 Lakh
+661,2022,Mahindra,Thar,TS09,automatic,petrol,60K km,11.57 Lakh
+662,2024,Maruti,Eeco,TG08,manual,petrol,10.5K km,5.54 Lakh
+663,2019,Hyundai,Creta,TS08,manual,diesel,64K km,9.30 Lakh
+664,2015,Honda,Amaze,TS07,manual,petrol,138K km,3.51 Lakh
+665,2022,Skoda,Slavia,TS07,manual,petrol,25.5K km,10.22 Lakh
+666,2013,Hyundai,i20,AP05,manual,diesel,94K km,3.31 Lakh
+667,2017,Nissan,Micra Active,AP21,manual,petrol,64.5K km,2.83 Lakh
+668,2022,Renault,Triber,AP39,manual,petrol,41.5K km,5.38 Lakh
+669,2012,Ford,Figo,AP29,manual,diesel,103.5K km,2.22 Lakh
+670,2021,Tata,Altroz,TS08,manual,diesel,107.5K km,5.68 Lakh
+671,2018,Maruti,Baleno,AP16,manual,petrol,35.5K km,5.56 Lakh
+672,2016,Maruti,Baleno,TS10,manual,petrol,85K km,4.74 Lakh
+673,2021,Skoda,Kushaq,TS07,manual,petrol,78.5K km,10.04 Lakh
+674,2018,Hyundai,Creta,TS08,manual,diesel,106K km,8.32 Lakh
+675,2022,Skoda,Kushaq,TS08,automatic,petrol,36.5K km,11.71 Lakh
+676,2015,Tata,Zest,AP16,manual,petrol,77K km,3.23 Lakh
+677,2020,Renault,Triber,TS08,automatic,petrol,44K km,5.35 Lakh
+678,2023,Maruti,XL6,TS09,manual,petrol,32.5K km,11.47 Lakh
+679,2018,Maruti,Vitara Brezza,AP03,automatic,diesel,125K km,6.54 Lakh
+680,2024,Honda,City,TS09,automatic,petrol,17.5K km,14.04 Lakh
+681,2020,Renault,Kwid,TS08,automatic,petrol,101K km,2.94 Lakh
+682,2016,Volkswagen,Polo,TS15,manual,diesel,92.5K km,3.78 Lakh
+683,2023,Hyundai,Creta,AP39,manual,petrol,19K km,13.74 Lakh
+684,2022,Skoda,Slavia,TS07,automatic,petrol,40.5K km,11.62 Lakh
+685,2020,Datsun,Redi-GO,TS07,manual,petrol,71.5K km,2.47 Lakh
+686,2020,Renault,Duster,AP39,manual,petrol,46K km,7.90 Lakh
+687,2018,Maruti,Swift,TS07,manual,petrol,34.5K km,5.87 Lakh
+688,2021,Maruti,Baleno,TS08,manual,petrol,32.5K km,6.26 Lakh
+689,2020,Hyundai,Creta,AP39,manual,diesel,61.5K km,10.92 Lakh
+690,2013,Honda,Brio,AP05,manual,petrol,70K km,2.34 Lakh
+691,2021,Jeep,Compass,AP39,automatic,petrol,43K km,15.90 Lakh
+692,2017,Volkswagen,Ameo,TS07,manual,petrol,40K km,4.56 Lakh
+693,2017,Nissan,Micra,TS07,manual,diesel,69K km,3.89 Lakh
+694,2022,Jeep,Compass,TS15,automatic,petrol,55K km,15.50 Lakh
+695,2019,Ford,Figo Aspire,TS13,manual,diesel,125K km,4.64 Lakh
+696,2022,Tata,Tigor,TS08,manual,petrol,54.5K km,5.25 Lakh
+697,2015,Honda,City,AP16,manual,diesel,97.5K km,4.89 Lakh
+698,2020,Kia,Seltos,TS10,automatic,petrol,60K km,12.40 Lakh
+699,2020,Tata,Altroz,AP39,manual,petrol,86.5K km,3.94 Lakh
+700,2018,Skoda,Kodiaq,TS08,automatic,diesel,73.5K km,19.90 Lakh
+701,2015,Honda,Mobilio,TS07,manual,petrol,108.5K km,4.47 Lakh
+702,2015,Maruti,Swift,AP37,manual,petrol,51K km,4.09 Lakh
+703,2023,Tata,Harrier,TS07,automatic,diesel,70.5K km,13.20 Lakh
+704,2018,Maruti,Vitara Brezza,AP16,manual,diesel,107K km,5.41 Lakh
+705,2024,Hyundai,i20 N Line,TG13,manual,petrol,5.5K km,8.67 Lakh
+706,2021,Hyundai,Grand i10 Nios,TS23,manual,petrol,24.5K km,6.17 Lakh
+707,2013,Nissan,Sunny,AP29,manual,diesel,67K km,3.45 Lakh
+708,2021,Honda,Amaze,TS07,manual,petrol,36.5K km,6.62 Lakh
+709,2013,Maruti,Wagon R 1.0,AP09,manual,cng,97K km,2.71 Lakh
+710,2016,Maruti,Ertiga,TS07,manual,diesel,101K km,6.78 Lakh
+711,2022,Hyundai,Venue,TS07,manual,diesel,58K km,8.34 Lakh
+712,2022,Tata,Nexon,TS07,manual,petrol,29.5K km,7.63 Lakh
+713,2019,Honda,Civic,TS08,automatic,petrol,72K km,12.19 Lakh
+714,2022,Maruti,Dzire,TS07,automatic,petrol,12.5K km,6.64 Lakh
+715,2017,Tata,Tiago,AP27,manual,diesel,74K km,3.67 Lakh
+716,2024,Nissan,Magnite,TG07,manual,petrol,9K km,5.28 Lakh
+717,2020,Renault,Kwid,TS07,manual,petrol,31.5K km,2.93 Lakh
+718,2016,Tata,Tiago,TS09,manual,petrol,18.5K km,3.85 Lakh
+719,2022,Maruti,Alto 800,TS08,manual,petrol,13.5K km,3.57 Lakh
+720,2017,Hyundai,Elite i20,TS07,manual,petrol,53.5K km,5.62 Lakh
+721,2017,Honda,Jazz,TS15,manual,petrol,80.5K km,4.15 Lakh
+722,2013,Maruti,Wagon R,AP10,manual,petrol,36K km,2.77 Lakh
+723,2018,Volkswagen,Polo,TS07,manual,petrol,77K km,4.61 Lakh
+724,2017,Volkswagen,Polo,TS08,manual,petrol,30K km,5.21 Lakh
+725,2023,Hyundai,Alcazar,TS07,automatic,diesel,22K km,17.62 Lakh
+726,2019,Volkswagen,Ameo,TS13,manual,diesel,56.5K km,5.09 Lakh
+727,2014,Maruti,Swift,AP28,manual,petrol,82.5K km,3.52 Lakh
+728,2021,Maruti,Baleno,TS08,automatic,petrol,63K km,6.35 Lakh
+729,2024,Kia,Sonet,TG07,manual,petrol,6K km,8.95 Lakh
+730,2014,Hyundai,Grand i10,AP09,manual,petrol,59K km,2.97 Lakh
+731,2016,Hyundai,Elite i20,TS09,manual,diesel,75K km,5.50 Lakh
+732,2015,Honda,City,TS09,manual,petrol,145.5K km,4.11 Lakh
+733,2019,Hyundai,Creta,TS08,manual,petrol,46.5K km,10.18 Lakh
+734,2022,Hyundai,Grand i10 Nios,TS15,manual,petrol,19.5K km,6.24 Lakh
+735,2021,Hyundai,Grand i10 Nios,TS09,automatic,petrol,18.5K km,6.23 Lakh
+736,2017,Hyundai,Creta,TS07,manual,petrol,41.5K km,8.70 Lakh
+737,2022,Hyundai,Santro,TS08,automatic,petrol,43.5K km,5.02 Lakh
+738,2013,Volkswagen,Polo,AP09,manual,petrol,62K km,3.26 Lakh
+739,2022,Maruti,Wagon R,TS08,automatic,petrol,31K km,5.68 Lakh
+740,2022,Maruti,Baleno,AP39,manual,petrol,36K km,5.87 Lakh
+741,2021,Hyundai,Grand i10 Nios,TS09,automatic,petrol,24.5K km,5.95 Lakh
+742,2015,Maruti,Alto K10,TS15,manual,petrol,33.5K km,2.66 Lakh
+743,2022,Renault,Kwid,TS07,automatic,petrol,21.5K km,4.64 Lakh
+744,2015,Honda,Mobilio,TS07,manual,petrol,66.5K km,4.27 Lakh
+745,2015,Honda,City,TS09,manual,diesel,74K km,5.65 Lakh
+746,2021,Kia,Sonet,TS08,manual,diesel,110K km,7.66 Lakh
+747,2015,Hyundai,Elite i20,TS15,manual,diesel,104K km,4.97 Lakh
+748,2023,Hyundai,i20 N Line,TS08,automatic,petrol,80K km,8.56 Lakh
+749,2019,Maruti,Wagon R 1.0,TS08,automatic,petrol,47.5K km,4.11 Lakh
+750,2019,Hyundai,Elite i20,TS07,manual,petrol,87K km,5.30 Lakh
+751,2013,Hyundai,Grand i10,AP28,manual,petrol,43.5K km,3.33 Lakh
+752,2023,Tata,Tiago,TS08,manual,petrol,21.5K km,4.92 Lakh
+753,2021,Kia,Seltos,TS07,manual,petrol,24K km,12.83 Lakh
+754,2023,Hyundai,Venue,TS07,manual,diesel,15.5K km,11.29 Lakh
+755,2022,Hyundai,New i20,TS09,manual,petrol,77.5K km,5.81 Lakh
+756,2023,Hyundai,Alcazar,TS12,automatic,diesel,50.5K km,14.81 Lakh
+757,2023,Tata,Punch,TS08,automatic,petrol,18.5K km,8.26 Lakh
+758,2022,Maruti,Dzire,TS08,manual,petrol,94K km,5.92 Lakh
+759,2021,Kia,Sonet,TS11,automatic,diesel,50K km,8.62 Lakh
+760,2019,Renault,Kwid,AP39,manual,petrol,69.5K km,3.16 Lakh
+761,2016,Maruti,Alto 800,TS08,manual,petrol,38K km,2.72 Lakh
+762,2022,Hyundai,Creta,TS07,manual,petrol,35.5K km,11.87 Lakh
+763,2018,Maruti,Ignis,TS16,manual,petrol,70.5K km,4.11 Lakh
+764,2017,Renault,Kwid,TS07,automatic,petrol,117.5K km,2.94 Lakh
+765,2019,Maruti,Baleno,TS07,manual,petrol,17.5K km,6.47 Lakh
+766,2018,Renault,Kwid,TS15,automatic,petrol,27K km,3.76 Lakh
+767,2023,Hyundai,Exter,TS29,manual,petrol,28K km,6.96 Lakh
+768,2021,Maruti,S-Presso,TS15,manual,petrol,33K km,3.63 Lakh
+769,2016,Toyota,Innova Crysta,TS09,automatic,diesel,112.5K km,15.39 Lakh
+770,2023,Maruti,Brezza,TS15,manual,petrol,71K km,9.95 Lakh
+771,2016,Maruti,Wagon R,TS09,manual,petrol,50K km,3.21 Lakh
+772,2015,Volkswagen,Vento,TS07,automatic,diesel,97.5K km,5.16 Lakh
+773,2021,Renault,Kwid,TS11,automatic,petrol,13K km,4.28 Lakh
+774,2022,Honda,WR-V,TS08,manual,petrol,12.5K km,7.81 Lakh
+775,2018,Honda,Amaze,TS08,automatic,petrol,73K km,5.18 Lakh
+776,2022,Maruti,XL6,TS07,automatic,petrol,30K km,11.29 Lakh
+777,2016,Hyundai,Grand i10,AP35,manual,petrol,76K km,3.69 Lakh
+778,2013,Hyundai,i10,AP28,manual,petrol,48.5K km,2.46 Lakh
+779,2024,Maruti,Swift,TS07,automatic,petrol,18.5K km,6.15 Lakh
+780,2020,Kia,Seltos,TS09,automatic,petrol,89.5K km,10.80 Lakh
+781,2019,Renault,Kwid,TS27,manual,petrol,72.5K km,3.05 Lakh
+782,2022,Tata,Harrier,TS08,automatic,diesel,41.5K km,16.17 Lakh
+783,2021,Toyota,Urban Cruiser,TS08,manual,petrol,37.5K km,7.49 Lakh
+784,2021,Hyundai,Aura,AP39,manual,petrol,32.5K km,6.03 Lakh
+785,2015,Honda,Amaze,AP16,manual,petrol,69K km,3.80 Lakh
+786,2021,Renault,Kwid,TS08,automatic,petrol,52.5K km,3.75 Lakh
+787,2022,Hyundai,Santro,TS08,manual,petrol,18K km,4.91 Lakh
+788,2018,Volkswagen,Polo,TS07,manual,petrol,65.5K km,4.70 Lakh
+789,2022,Nissan,Magnite,TS07,automatic,petrol,50K km,7.45 Lakh
+790,2018,Tata,Tiago,TS07,automatic,petrol,16K km,4.38 Lakh
+791,2024,Hyundai,Verna,TG07,manual,petrol,42.5K km,11.98 Lakh
+792,2023,Mahindra,Scorpio N,TS08,automatic,petrol,55K km,19.23 Lakh
+793,2022,Maruti,S-Presso,TS13,manual,petrol,15.5K km,4.15 Lakh
+794,2013,Hyundai,i20,AP09,manual,petrol,86.5K km,3.19 Lakh
+795,2018,Datsun,Redi-GO,TS09,manual,petrol,39.5K km,2.32 Lakh
+796,2022,Kia,Seltos,TS07,automatic,petrol,28K km,12.84 Lakh
+797,2024,Mahindra,XUV700,TG09,automatic,petrol,15.5K km,23.32 Lakh
+798,2023,Toyota,Glanza,TS07,automatic,petrol,22K km,8.42 Lakh
+799,2025,Toyota,Glanza,TG08,automatic,petrol,3.5K km,9.90 Lakh
+800,2023,Volkswagen,Virtus,TS07,manual,petrol,49K km,10.58 Lakh
+801,2017,Nissan,Micra,TS08,automatic,petrol,103.5K km,3.14 Lakh
+802,2018,Maruti,Dzire,TS09,automatic,diesel,85.5K km,6.54 Lakh
+803,2018,Ford,Freestyle,TS08,manual,diesel,98K km,4.59 Lakh
+804,2021,Maruti,Baleno,TS08,manual,petrol,34.5K km,6.65 Lakh
+805,2013,Maruti,Alto K10,AP29,manual,petrol,59K km,1.98 Lakh
+806,2022,Hyundai,Alcazar,TS07,manual,diesel,68K km,15.60 Lakh
+807,2017,Maruti,Baleno,TS07,automatic,petrol,32K km,5.95 Lakh
+808,2022,Hyundai,Venue,AP39,automatic,petrol,28.5K km,10.11 Lakh
+809,2019,Hyundai,Elite i20,TS07,manual,diesel,104K km,6.59 Lakh
+810,2022,Nissan,Magnite,AP39,manual,petrol,21.5K km,6.14 Lakh
+811,2012,Hyundai,i10,AP28,automatic,petrol,64.5K km,2.78 Lakh
+812,2016,Renault,Kwid,TS07,manual,petrol,147K km,2.16 Lakh
+813,2022,Volkswagen,Virtus,TS09,automatic,petrol,31.5K km,12.01 Lakh
+814,2024,Renault,Triber,TG07,automatic,petrol,19.5K km,7.71 Lakh
+815,2022,Hyundai,Grand i10 Nios,TS08,manual,cng,22.5K km,6.19 Lakh
+816,2023,Hyundai,Exter,TS07,automatic,petrol,13.5K km,8 Lakh
+817,2013,Hyundai,i20,AP10,manual,diesel,95K km,3.59 Lakh
+818,2016,Hyundai,Grand i10,TS10,automatic,petrol,23.5K km,4.48 Lakh
+819,2024,Maruti,Grand Vitara,AP40,automatic,hybrid,24K km,16.82 Lakh
+820,2024,Tata,Altroz,TS08,manual,diesel,25K km,6.96 Lakh
+821,2015,Maruti,Celerio,TS10,manual,petrol,80.5K km,3 Lakh
+822,2014,Hyundai,Elite i20,TS09,manual,petrol,47K km,4.14 Lakh
+823,2016,Maruti,Celerio,TS10,automatic,petrol,22K km,4.06 Lakh
+824,2020,Tata,Tiago,TS08,automatic,petrol,60.5K km,4.83 Lakh
+825,2017,Ford,Figo Aspire,TS08,manual,diesel,107K km,3.60 Lakh
+826,2012,Maruti,Swift,AP23,manual,diesel,130K km,3.32 Lakh
+827,2017,Hyundai,Verna,TS09,automatic,petrol,21K km,8.32 Lakh
+828,2018,Maruti,S-Cross,AP05,manual,diesel,70.5K km,7.42 Lakh
+829,2016,Maruti,Swift,TS08,manual,diesel,90.5K km,4.27 Lakh
+830,2019,Maruti,Vitara Brezza,TS11,automatic,diesel,41K km,8.82 Lakh
+831,2022,Maruti,Alto 800,TS08,manual,petrol,29.5K km,3.32 Lakh
+832,2020,Renault,Kwid,TS15,automatic,petrol,27K km,3.48 Lakh
+833,2019,Renault,Triber,TS08,manual,petrol,69.5K km,4.85 Lakh
+834,2022,Hyundai,Grand i10 Nios,TS07,manual,petrol,18K km,6.27 Lakh
+835,2021,Kia,Sonet,TS10,manual,petrol,44.5K km,8.72 Lakh
+836,2019,Volkswagen,Polo,TS07,manual,petrol,36.5K km,4.97 Lakh
+837,2017,Renault,Kwid,TS11,manual,petrol,39K km,2.78 Lakh
+838,2017,Maruti,Swift,AP31,manual,diesel,109.5K km,4.22 Lakh
+839,2023,Mahindra,Scorpio N,TS08,automatic,diesel,43.5K km,19.46 Lakh
+840,2021,Kia,Sonet,TS07,manual,petrol,37K km,7.85 Lakh
+841,2023,Hyundai,Verna,TS09,automatic,petrol,32.5K km,14.99 Lakh
+842,2022,Tata,Nexon,AP39,automatic,petrol,14.5K km,9.18 Lakh
+843,2024,Maruti,XL6,TG10,automatic,petrol,5K km,13.88 Lakh
+844,2022,Hyundai,Creta,TS08,manual,diesel,64.5K km,13.44 Lakh
+845,2015,Hyundai,i10,TS13,manual,petrol,56.5K km,3.21 Lakh
+846,2021,Volkswagen,Taigun,TS07,automatic,petrol,65.5K km,12.12 Lakh
+847,2021,MG,Hector,TS07,manual,diesel,61K km,11.72 Lakh
+848,2019,Hyundai,Grand i10,TS08,automatic,petrol,72K km,5.13 Lakh
+849,2019,Maruti,Ignis,TS09,automatic,petrol,28.5K km,5.17 Lakh
+850,2025,Mahindra,XUV700,TG09,manual,diesel,17.5K km,20.42 Lakh
+851,2017,Ford,EcoSport,AP37,manual,diesel,149K km,4.65 Lakh
+852,2017,Maruti,Dzire,TS09,automatic,petrol,67.5K km,5.75 Lakh
+853,2023,Mahindra,Thar,TS08,automatic,diesel,44K km,14.33 Lakh
+854,2017,Tata,Hexa,TS15,manual,diesel,86K km,7.92 Lakh
+855,2021,Maruti,XL6,TS23,automatic,petrol,60.5K km,9.69 Lakh
+856,2024,Mahindra,XUV 3XO,TG07,automatic,diesel,27.5K km,11.39 Lakh
+857,2022,Mahindra,Thar,TS07,manual,petrol,44.5K km,11.48 Lakh
+858,2019,Hyundai,Venue,TS09,manual,diesel,40.5K km,7.62 Lakh
+859,2019,Maruti,Swift,TS07,automatic,diesel,84K km,6.48 Lakh
+860,2025,Mahindra,Scorpio N,TG08,automatic,diesel,22.5K km,22.57 Lakh
+861,2021,Tata,Nexon,TS36,automatic,diesel,37K km,9.62 Lakh
+862,2022,Hyundai,Alcazar,TS10,automatic,petrol,20K km,16.04 Lakh
+863,2024,Maruti,XL6,TG13,manual,petrol,43K km,9.62 Lakh
+864,2017,Renault,Kwid,TS24,automatic,petrol,98K km,2.68 Lakh
+865,2020,Kia,Sonet,AP39,manual,petrol,41K km,6.81 Lakh
+866,2021,Hyundai,Venue,AP39,manual,petrol,45K km,7.61 Lakh
+867,2016,Maruti,Swift,TS12,manual,diesel,61.5K km,4.76 Lakh
+868,2023,Maruti,Brezza,TS07,automatic,petrol,19.5K km,12.26 Lakh
+869,2022,Tata,Harrier,TS24,manual,diesel,107.5K km,14.26 Lakh
+870,2016,Maruti,Ritz,TS15,manual,petrol,139.5K km,2.78 Lakh
+871,2021,Mahindra,Thar,TS08,automatic,petrol,20K km,11.72 Lakh
+872,2023,Hyundai,Venue,AP39,automatic,petrol,27.5K km,10.88 Lakh
+873,2016,Maruti,Swift,TS07,manual,diesel,76.5K km,4.54 Lakh
+874,2022,Honda,Amaze,AP39,automatic,petrol,28.5K km,7.49 Lakh
+875,2016,Hyundai,Creta,TG07,automatic,diesel,100.5K km,7 Lakh
